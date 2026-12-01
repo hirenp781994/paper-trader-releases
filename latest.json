@@ -1,0 +1,5 @@
+{
+  "build": 37,
+  "notes": "Keeps trading while pop-up alerts are off; retries an unfilled sell as a limit order.",
+  "broker_windows_zip": "https://raw.githubusercontent.com/hirenp781994/paper-trader-releases/main/broker/PaperTrader-Broker-Windows-v37.zip"
+}
